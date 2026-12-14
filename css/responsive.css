@@ -1,0 +1,3224 @@
+/*======================================================================
+                NEXSCRIPT TECHNOLOGIES
+                    RESPONSIVE.CSS
+                    VERSION 3.0
+======================================================================*/
+
+
+/*======================================================================
+                    LARGE LAPTOP
+                1400px and Below
+======================================================================*/
+
+@media (max-width:1400px){
+
+/*==========================
+        CONTAINER
+==========================*/
+
+.container{
+
+    max-width:1200px;
+
+}
+
+
+/*==========================
+        HERO
+==========================*/
+
+.hero{
+
+    gap:50px;
+
+}
+
+.hero-left h1{
+
+    font-size:56px;
+
+}
+
+.hero-left h2{
+
+    font-size:28px;
+
+}
+
+.hero-right img{
+
+    max-width:520px;
+
+}
+
+
+/*==========================
+        ABOUT
+==========================*/
+
+.about-container{
+
+    gap:50px;
+
+}
+
+.about-image img{
+
+    max-width:450px;
+
+}
+
+
+/*==========================
+        SERVICES
+==========================*/
+
+.services-container{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+/*==========================
+        WHY US
+==========================*/
+
+.why-container{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+/*==========================
+        PROJECTS
+==========================*/
+
+.projects-container{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+/*==========================
+        RESEARCH
+==========================*/
+
+.research-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+/*==========================
+        INTERNSHIP
+==========================*/
+
+.internship-container{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+/*==========================
+        CAREERS
+==========================*/
+
+.career-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+/*==========================
+        TESTIMONIALS
+==========================*/
+
+.testimonial-container{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+/*==========================
+        FOOTER
+==========================*/
+
+.footer-container{
+
+    grid-template-columns:
+
+    2fr
+
+    1fr
+
+    1fr
+
+    1.2fr;
+
+}
+
+}
+
+/*======================================================================
+                    LAPTOP RESPONSIVE
+                    1200px and Below
+======================================================================*/
+
+@media (max-width:1200px){
+
+/*==========================
+        HEADER
+==========================*/
+
+.navbar{
+
+    height:85px;
+
+    padding:0 30px;
+
+}
+
+.logo img{
+
+    width:60px;
+
+    height:60px;
+
+}
+
+.logo-text h2{
+
+    font-size:24px;
+
+}
+
+.logo-text p{
+
+    font-size:10px;
+
+    letter-spacing:2px;
+
+}
+
+.nav-links{
+
+    gap:22px;
+
+}
+
+.nav-links a{
+
+    font-size:15px;
+
+}
+
+.btn-nav{
+
+    padding:12px 24px;
+
+    font-size:14px;
+
+}
+
+/*==========================
+        COMMON
+==========================*/
+
+section{
+
+    padding:90px 6%;
+
+}
+
+.section-title h2{
+
+    font-size:40px;
+
+}
+
+.section-title p{
+
+    font-size:16px;
+
+}
+
+/*==========================
+        HERO
+==========================*/
+
+.hero{
+
+    gap:45px;
+
+    min-height:auto;
+
+}
+
+.hero-left h1{
+
+    font-size:52px;
+
+}
+
+.hero-left h2{
+
+    font-size:26px;
+
+}
+
+.hero-left p{
+
+    font-size:16px;
+
+}
+
+.hero-right img{
+
+    max-width:500px;
+
+}
+
+.hero-highlights{
+
+    gap:18px;
+
+}
+
+/*==========================
+        ABOUT
+==========================*/
+
+.about-container{
+
+    gap:45px;
+
+}
+
+.about-content{
+
+    padding:35px;
+
+}
+
+.about-content h3{
+
+    font-size:34px;
+
+}
+
+.about-image img{
+
+    max-width:420px;
+
+}
+
+/*==========================
+        VISION
+==========================*/
+
+.vm-container{
+
+    gap:30px;
+
+}
+
+.vm-card{
+
+    padding:35px;
+
+}
+
+/*==========================
+        SERVICES
+==========================*/
+
+.services-container{
+
+    gap:25px;
+
+}
+
+.service-card{
+
+    padding:30px;
+
+}
+
+/*==========================
+        WHY US
+==========================*/
+
+.why-container{
+
+    gap:25px;
+
+}
+
+.why-card{
+
+    padding:30px;
+
+}
+
+.why-stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        FOUNDER
+==========================*/
+
+.founder-wrapper{
+
+    gap:45px;
+
+}
+
+.founder-image{
+
+    flex:0 0 260px;
+
+}
+
+.founder-image img{
+
+    width:240px;
+
+    height:240px;
+
+}
+
+.founder-content{
+
+    padding:35px;
+
+}
+
+.founder-content h2{
+
+    font-size:36px;
+
+}
+
+/*==========================
+        PROJECTS
+==========================*/
+
+.projects-container{
+
+    gap:25px;
+
+}
+
+.project-card.featured{
+
+    grid-column:span 1;
+
+}
+
+/*==========================
+        RESEARCH
+==========================*/
+
+.research-stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        INTERNSHIP
+==========================*/
+
+.internship-container{
+
+    gap:25px;
+
+}
+
+/*==========================
+        CAREERS
+==========================*/
+
+.career-container{
+
+    gap:25px;
+
+}
+
+/*==========================
+        TESTIMONIALS
+==========================*/
+
+.testimonial-container{
+
+    gap:25px;
+
+}
+
+/*==========================
+        CONTACT
+==========================*/
+
+.contact-container{
+
+    gap:40px;
+
+}
+
+.contact-form{
+
+    padding:35px;
+
+}
+
+/*==========================
+        FOOTER
+==========================*/
+
+.footer-container{
+
+    gap:35px;
+
+}
+
+.footer-logo h2{
+
+    font-size:26px;
+
+}
+
+.footer-column h3{
+
+    font-size:22px;
+
+}
+
+}
+
+/*======================================================================
+                    TABLET RESPONSIVE
+                    992px and Below
+======================================================================*/
+
+@media (max-width:992px){
+
+/*==========================
+        COMMON
+==========================*/
+
+section{
+
+    padding:80px 5%;
+
+}
+
+.container{
+
+    width:100%;
+
+}
+
+/*==========================
+        HEADER
+==========================*/
+
+.navbar{
+
+    height:80px;
+
+    padding:0 25px;
+
+}
+
+/*==========================
+        LOGO
+==========================*/
+
+.logo img{
+
+    width:55px;
+
+    height:55px;
+
+}
+
+.logo-text h2{
+
+    font-size:22px;
+
+}
+
+.logo-text p{
+
+    font-size:10px;
+
+}
+
+/*==========================
+        MOBILE MENU ICON
+==========================*/
+
+.menu-toggle{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:30px;
+
+    color:var(--primary);
+
+    cursor:pointer;
+
+    width:45px;
+
+    height:45px;
+
+    z-index:10001;
+
+    transition:.3s ease;
+
+}
+
+
+/*==========================
+        MOBILE NAVIGATION
+==========================*/
+
+.nav-links{
+
+    position:fixed;
+
+    top:80px;
+
+    right:-100%;
+
+    width:300px;
+
+    height:calc(100vh - 80px);
+
+    background:#FFFFFF;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    align-items:flex-start;
+
+    padding:30px 25px;
+
+    gap:8px;
+
+    box-shadow:-12px 0 35px rgba(0,0,0,.12);
+
+    transition:right .4s ease;
+
+    overflow-y:auto;
+
+    z-index:10000;
+
+}
+
+
+/*==========================
+        OPEN MOBILE MENU
+==========================*/
+
+.nav-links.mobile-active{
+
+    right:0;
+
+}
+
+
+/*==========================
+        MOBILE MENU ITEMS
+==========================*/
+
+.nav-links li{
+
+    width:100%;
+
+    list-style:none;
+
+}
+
+
+.nav-links a{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:14px 15px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:var(--primary);
+
+    border-radius:10px;
+
+    transition:.3s ease;
+
+}
+
+
+/*==========================
+        MOBILE HOVER
+==========================*/
+
+.nav-links a:hover{
+
+    background:#EDF4FF;
+
+    color:var(--primary);
+
+    padding-left:20px;
+
+}
+
+
+/*==========================
+        ACTIVE LINK
+==========================*/
+
+.nav-links a.active{
+
+    background:#EDF4FF;
+
+    color:var(--primary);
+
+}
+
+
+/* Remove desktop underline */
+
+.nav-links a::after{
+
+    display:none;
+
+}
+
+
+/*==========================
+        HIDE GET IN TOUCH
+==========================*/
+
+.btn-nav{
+
+    display:none;
+
+}
+
+/*==========================
+        HERO
+==========================*/
+
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:50px;
+
+}
+
+.hero-left{
+
+    order:2;
+
+}
+
+.hero-right{
+
+    order:1;
+
+}
+
+.hero-left p{
+
+    margin:auto;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-highlights{
+
+    justify-content:center;
+
+}
+
+.hero-right img{
+
+    max-width:420px;
+
+}
+
+/*==========================
+        ABOUT
+==========================*/
+
+.about-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.about-image{
+
+    order:1;
+
+}
+
+.about-content{
+
+    order:2;
+
+}
+
+/*==========================
+        VISION
+==========================*/
+
+.vm-container{
+
+    flex-direction:column;
+
+}
+
+.vm-divider{
+
+    display:none;
+
+}
+
+/*==========================
+        SERVICES
+==========================*/
+
+.services-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        WHY US
+==========================*/
+
+.why-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.why-stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        FOUNDER
+==========================*/
+
+.founder-wrapper{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.founder-highlights{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.founder-social{
+
+    justify-content:center;
+
+}
+
+/*==========================
+        PROJECTS
+==========================*/
+
+.projects-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        RESEARCH
+==========================*/
+
+.research-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.research-stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        INTERNSHIPS
+==========================*/
+
+.internship-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.certification-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        CAREERS
+==========================*/
+
+.career-container{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        TESTIMONIALS
+==========================*/
+
+.testimonial-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*==========================
+        CONTACT
+==========================*/
+
+.contact-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-form{
+
+    margin-top:20px;
+
+}
+
+/*==========================
+        FOOTER
+==========================*/
+
+.footer-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+}
+
+.footer-bottom{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+}
+
+/*======================================================================
+                    TABLET & LARGE MOBILE
+                    768px and Below
+======================================================================*/
+
+@media (max-width:768px){
+
+/*==========================
+        COMMON
+==========================*/
+
+section{
+
+    padding:70px 5%;
+
+}
+
+.section-title{
+
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    font-size:34px;
+
+}
+
+.section-title p{
+
+    font-size:15px;
+
+}
+
+/*==========================
+        HEADER
+==========================*/
+
+body{
+
+    padding-top:80px;
+
+}
+
+.navbar{
+
+    height:80px;
+
+    padding:0 20px;
+
+}
+
+.logo img{
+
+    width:50px;
+
+    height:50px;
+
+}
+
+.logo-text h2{
+
+    font-size:20px;
+
+}
+
+.logo-text p{
+
+    display:none;
+
+}
+
+.nav-links{
+
+    width:100%;
+
+}
+
+/*==========================
+        HERO
+==========================*/
+
+.hero{
+
+    min-height:auto;
+
+    padding:50px 5%;
+
+    gap:40px;
+
+}
+
+.hero-left h4{
+
+    font-size:16px;
+
+}
+
+.hero-left h1{
+
+    font-size:42px;
+
+}
+
+.hero-left h2{
+
+    font-size:22px;
+
+}
+
+.hero-left p{
+
+    font-size:15px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.hero-buttons a{
+
+    width:100%;
+
+}
+
+.hero-right img{
+
+    max-width:350px;
+
+}
+
+.hero-highlights{
+
+    grid-template-columns:1fr;
+
+}
+
+.highlight-card{
+
+    min-width:100%;
+
+}
+
+/*==========================
+        ABOUT
+==========================*/
+
+.about-content{
+
+    padding:30px;
+
+}
+
+.about-content h3{
+
+    font-size:30px;
+
+}
+
+.about-image img{
+
+    max-width:350px;
+
+}
+
+.about-stats{
+
+    grid-template-columns:1fr;
+
+}
+
+.about-features{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        VISION
+==========================*/
+
+.vm-card{
+
+    padding:30px;
+
+}
+
+.vm-card h3{
+
+    font-size:28px;
+
+}
+
+.vm-features{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        SERVICES
+==========================*/
+
+.services-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.service-card{
+
+    padding:30px;
+
+}
+
+/*==========================
+        WHY US
+==========================*/
+
+.why-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.why-stats{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        FOUNDER
+==========================*/
+
+.founder-content{
+
+    padding:30px;
+
+}
+
+.founder-content h2{
+
+    font-size:30px;
+
+}
+
+.founder-content h4{
+
+    font-size:18px;
+
+}
+
+.founder-image img{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+.founder-highlights{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        PROJECTS
+==========================*/
+
+.projects-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.project-card.featured{
+
+    grid-column:auto;
+
+}
+
+/*==========================
+        RESEARCH
+==========================*/
+
+.research-stats{
+
+    grid-template-columns:1fr;
+
+}
+
+.research-timeline{
+
+    padding-left:20px;
+
+}
+
+.timeline-item{
+
+    padding-left:30px;
+
+}
+
+/*==========================
+        INTERNSHIPS
+==========================*/
+
+.internship-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.certification{
+
+    padding:30px;
+
+}
+
+.certification-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        CAREERS
+==========================*/
+
+.job-details{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        TESTIMONIALS
+==========================*/
+
+.testimonial-container{
+
+    grid-template-columns:1fr;
+
+}
+
+/*==========================
+        FAQ
+==========================*/
+
+.faq-question{
+
+    padding:20px;
+
+}
+
+.faq-question h3{
+
+    font-size:18px;
+
+}
+
+.faq-answer p{
+
+    padding:0 20px 20px;
+
+}
+
+/*==========================
+        CONTACT
+==========================*/
+
+.contact-form{
+
+    padding:30px;
+
+}
+
+.contact-card{
+
+    padding:22px;
+
+}
+
+.contact-card i{
+
+    width:55px;
+
+    height:55px;
+
+    font-size:20px;
+
+}
+
+.contact-map iframe{
+
+    height:300px;
+
+}
+
+/*==========================
+        FOOTER
+==========================*/
+
+.footer-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.footer-logo{
+
+    justify-content:center;
+
+}
+
+.footer-social{
+
+    justify-content:center;
+
+}
+
+.footer-contact div{
+
+    justify-content:center;
+
+}
+
+.footer-column h3::after{
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+.footer-newsletter form{
+
+    flex-direction:column;
+
+}
+
+.footer-newsletter button{
+
+    width:100%;
+
+    border-radius:50px;
+
+}
+
+/*==========================
+        FLOATING BUTTONS
+==========================*/
+
+.whatsapp-btn{
+
+    left:20px;
+
+    bottom:20px;
+
+    width:55px;
+
+    height:55px;
+
+    font-size:26px;
+
+}
+
+#topBtn{
+
+    right:20px;
+
+    bottom:20px;
+
+    width:50px;
+
+    height:50px;
+
+    font-size:20px;
+
+}
+
+}
+
+/*======================================================================
+                    PART 5
+            MOBILE RESPONSIVE (576px,480px,360px,320px)
+======================================================================*/
+
+
+/*======================================================================
+                    MOBILE
+                    576px and Below
+======================================================================*/
+
+@media (max-width:576px){
+
+body{
+
+    font-size:15px;
+
+}
+
+section{
+
+    padding:60px 20px;
+
+}
+
+.container{
+
+    width:100%;
+
+}
+
+.section-title{
+
+    margin-bottom:40px;
+
+}
+
+.section-title h2{
+
+    font-size:30px;
+
+}
+
+.section-title p{
+
+    font-size:15px;
+
+}
+
+.hero{
+
+    padding:40px 20px;
+
+}
+
+.hero-left h1{
+
+    font-size:34px;
+
+}
+
+.hero-left h2{
+
+    font-size:20px;
+
+}
+
+.hero-left p{
+
+    font-size:15px;
+
+}
+
+.hero-right img{
+
+    max-width:280px;
+
+}
+
+.btn-primary,
+
+.btn-secondary,
+
+.btn-nav{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.about-content,
+
+.vm-card,
+
+.service-card,
+
+.why-card,
+
+.project-card,
+
+.research-card,
+
+.internship-card,
+
+.career-card,
+
+.testimonial-card,
+
+.contact-form,
+
+.contact-card{
+
+    padding:25px;
+
+}
+
+.founder-image img{
+
+    width:180px;
+
+    height:180px;
+
+}
+
+.founder-content h2{
+
+    font-size:28px;
+
+}
+
+.founder-content h4{
+
+    font-size:17px;
+
+}
+
+.counter{
+
+    font-size:32px;
+
+}
+
+.project-image img{
+
+    height:220px;
+
+}
+
+.contact-map iframe{
+
+    height:250px;
+
+}
+
+.footer{
+
+    text-align:center;
+
+}
+
+.footer-logo{
+
+    flex-direction:column;
+
+}
+
+.footer-contact div{
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.footer-newsletter input{
+
+    width:100%;
+
+}
+
+.footer-newsletter button{
+
+    width:100%;
+
+    border-radius:50px;
+
+}
+
+.whatsapp-btn{
+
+    width:50px;
+
+    height:50px;
+
+    font-size:24px;
+
+}
+
+#topBtn{
+
+    width:48px;
+
+    height:48px;
+
+    font-size:18px;
+
+}
+
+}
+
+
+/*======================================================================
+                    SMALL MOBILE
+                    480px
+======================================================================*/
+
+@media (max-width:480px){
+
+.logo img{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+.logo-text h2{
+
+    font-size:18px;
+
+}
+
+.hero-left h1{
+
+    font-size:30px;
+
+}
+
+.hero-left h2{
+
+    font-size:18px;
+
+}
+
+.section-title h2{
+
+    font-size:28px;
+
+}
+
+.about-content h3{
+
+    font-size:26px;
+
+}
+
+.vm-card h3,
+
+.service-card h3,
+
+.project-content h3,
+
+.research-card h3,
+
+.career-card h3{
+
+    font-size:22px;
+
+}
+
+.contact-card{
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.contact-card i{
+
+    margin-bottom:15px;
+
+}
+
+.project-info{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.job-header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    align-items:flex-start;
+
+}
+
+}
+
+
+/*======================================================================
+                    VERY SMALL MOBILE
+                    360px
+======================================================================*/
+
+@media (max-width:360px){
+
+.hero-left h1{
+
+    font-size:26px;
+
+}
+
+.hero-left h2{
+
+    font-size:17px;
+
+}
+
+.section-title h2{
+
+    font-size:24px;
+
+}
+
+.logo-text h2{
+
+    font-size:16px;
+
+}
+
+.navbar{
+
+    padding:0 15px;
+
+}
+
+.hero-right img{
+
+    max-width:230px;
+
+}
+
+.founder-image img{
+
+    width:150px;
+
+    height:150px;
+
+}
+
+.btn-primary,
+
+.btn-secondary{
+
+    padding:14px 20px;
+
+    font-size:14px;
+
+}
+
+}
+
+
+/*======================================================================
+                    EXTRA SMALL DEVICES
+                    320px
+======================================================================*/
+
+@media (max-width:320px){
+
+body{
+
+    font-size:14px;
+
+}
+
+.hero-left h1{
+
+    font-size:24px;
+
+}
+
+.hero-left h2{
+
+    font-size:16px;
+
+}
+
+.section-title h2{
+
+    font-size:22px;
+
+}
+
+.logo img{
+
+    width:40px;
+
+    height:40px;
+
+}
+
+.logo-text h2{
+
+    font-size:15px;
+
+}
+
+.whatsapp-btn{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+#topBtn{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+}
+
+/*======================================================================
+            RESEARCH / INTERNATIONAL JOURNAL CTA
+                    MOBILE RESPONSIVE FIX
+======================================================================*/
+
+
+/*=========================================================
+                    TABLET / MOBILE
+                    768px and Below
+=========================================================*/
+
+@media (max-width:768px){
+
+    .research-cta{
+
+        width:100%;
+
+        max-width:100%;
+
+        margin-top:50px;
+
+        padding:45px 25px;
+
+        border-radius:22px;
+
+        box-sizing:border-box;
+
+        overflow:hidden;
+
+        text-align:center;
+
+    }
+
+
+    /* CTA CONTENT */
+
+    .research-cta-content{
+
+        width:100%;
+
+        max-width:100%;
+
+        margin:0 auto;
+
+        text-align:center;
+
+    }
+
+
+    /* CTA HEADING */
+
+    .research-cta h3,
+    .research-cta-content h3{
+
+        width:100%;
+
+        max-width:100%;
+
+        margin:0 auto 20px;
+
+        font-size:30px;
+
+        line-height:1.3;
+
+        font-weight:700;
+
+        text-align:center;
+
+        word-break:normal;
+
+        overflow-wrap:normal;
+
+    }
+
+
+    /* CTA PARAGRAPH */
+
+    .research-cta p,
+    .research-cta-content p{
+
+        width:100%;
+
+        max-width:650px;
+
+        margin:0 auto 30px;
+
+        padding:0;
+
+        font-size:16px;
+
+        line-height:1.7;
+
+        text-align:center;
+
+        word-spacing:normal;
+
+        letter-spacing:normal;
+
+        white-space:normal;
+
+        overflow-wrap:break-word;
+
+    }
+
+
+    /* CTA FEATURES */
+
+    .research-cta .cta-features{
+
+        grid-template-columns:1fr;
+
+        gap:15px;
+
+        margin:30px 0;
+
+    }
+
+
+    /* CTA BUTTONS */
+
+    .research-cta-buttons{
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:15px;
+
+        width:100%;
+
+        margin-top:30px;
+
+    }
+
+
+    .research-cta-buttons .btn-primary,
+    .research-cta-buttons .btn-secondary{
+
+        width:100%;
+
+        max-width:300px;
+
+        min-width:0;
+
+        justify-content:center;
+
+        box-sizing:border-box;
+
+    }
+
+}
+
+
+
+/*=========================================================
+                    MOBILE
+                    576px and Below
+=========================================================*/
+
+@media (max-width:576px){
+
+    .research-cta{
+
+        padding:38px 20px;
+
+        margin-top:40px;
+
+        border-radius:20px;
+
+    }
+
+
+    .research-cta h3,
+    .research-cta-content h3{
+
+        font-size:26px;
+
+        line-height:1.3;
+
+        margin-bottom:18px;
+
+    }
+
+
+    .research-cta p,
+    .research-cta-content p{
+
+        font-size:15px;
+
+        line-height:1.7;
+
+        text-align:center;
+
+        word-spacing:normal;
+
+        letter-spacing:normal;
+
+        margin-bottom:25px;
+
+    }
+
+
+    .research-cta .cta-features{
+
+        grid-template-columns:1fr;
+
+        gap:12px;
+
+        margin:25px 0;
+
+    }
+
+
+    .research-cta .cta-feature{
+
+        padding:15px;
+
+    }
+
+
+    .research-cta-buttons{
+
+        margin-top:25px;
+
+    }
+
+
+    .research-cta-buttons .btn-primary,
+    .research-cta-buttons .btn-secondary{
+
+        width:100%;
+
+        max-width:280px;
+
+        min-width:0;
+
+    }
+
+}
+
+
+
+/*=========================================================
+                    SMALL MOBILE
+                    480px and Below
+=========================================================*/
+
+@media (max-width:480px){
+
+    .research-cta{
+
+        padding:32px 18px;
+
+        border-radius:18px;
+
+    }
+
+
+    .research-cta h3,
+    .research-cta-content h3{
+
+        font-size:23px;
+
+        line-height:1.3;
+
+    }
+
+
+    .research-cta p,
+    .research-cta-content p{
+
+        font-size:14px;
+
+        line-height:1.65;
+
+    }
+
+
+    .research-cta .cta-feature{
+
+        padding:14px;
+
+        gap:10px;
+
+    }
+
+
+    .research-cta .cta-feature span{
+
+        font-size:14px;
+
+        line-height:1.5;
+
+    }
+
+}
+
+
+
+/*=========================================================
+                    VERY SMALL MOBILE
+                    360px and Below
+=========================================================*/
+
+@media (max-width:360px){
+
+    .research-cta{
+
+        padding:28px 15px;
+
+        margin-top:30px;
+
+    }
+
+
+    .research-cta h3,
+    .research-cta-content h3{
+
+        font-size:21px;
+
+    }
+
+
+    .research-cta p,
+    .research-cta-content p{
+
+        font-size:13.5px;
+
+        line-height:1.6;
+
+    }
+
+
+    .research-cta-buttons .btn-primary,
+    .research-cta-buttons .btn-secondary{
+
+        max-width:100%;
+
+        font-size:14px;
+
+        padding:14px 18px;
+
+    }
+
+}
+
+/*======================================================================
+        RESEARCH SECTIONS - COMPLETE MOBILE RESPONSIVE FIX
+======================================================================*/
+
+
+/*=========================================================
+                    TABLET
+                    768px and BELOW
+=========================================================*/
+
+@media (max-width:768px){
+
+    /*-----------------------------------------------------
+        1. INTERNATIONAL JOURNAL PUBLICATION SUPPORT
+    -----------------------------------------------------*/
+
+    .journal-container{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+        gap:22px;
+
+        width:100%;
+
+        margin-top:30px;
+
+    }
+
+
+    .journal-card{
+
+        width:100%;
+
+        min-width:0;
+
+        height:auto;
+
+        padding:28px 24px;
+
+        box-sizing:border-box;
+
+        overflow:hidden;
+
+    }
+
+
+    .journal-card h4{
+
+        font-size:22px;
+
+        line-height:1.35;
+
+        margin-bottom:15px;
+
+        word-break:normal;
+
+        overflow-wrap:break-word;
+
+    }
+
+
+    .journal-card p{
+
+        font-size:15px;
+
+        line-height:1.7;
+
+        text-align:left;
+
+        word-spacing:normal;
+
+        letter-spacing:normal;
+
+        margin:0;
+
+        overflow-wrap:break-word;
+
+        word-break:normal;
+
+    }
+
+
+    .journal-card i{
+
+        width:65px;
+
+        height:65px;
+
+        font-size:26px;
+
+        margin-bottom:20px;
+
+        flex-shrink:0;
+
+    }
+
+
+
+    /*-----------------------------------------------------
+        2. OUR RESEARCH EXPERTISE
+    -----------------------------------------------------*/
+
+    .domain-container{
+
+        display:grid;
+
+        grid-template-columns:repeat(2, minmax(0,1fr));
+
+        gap:16px;
+
+        width:100%;
+
+        margin-top:30px;
+
+    }
+
+
+    .domain-card{
+
+        width:100%;
+
+        min-width:0;
+
+        min-height:145px;
+
+        padding:22px 12px;
+
+        box-sizing:border-box;
+
+        overflow:hidden;
+
+    }
+
+
+    .domain-card i{
+
+        width:58px;
+
+        height:58px;
+
+        font-size:24px;
+
+        margin-bottom:14px;
+
+        flex-shrink:0;
+
+    }
+
+
+    .domain-card span{
+
+        font-size:15px;
+
+        line-height:1.4;
+
+        text-align:center;
+
+        overflow-wrap:break-word;
+
+    }
+
+
+    /* If domain name is directly inside the card */
+
+    .domain-card{
+
+        font-size:15px;
+
+        line-height:1.4;
+
+        text-align:center;
+
+        overflow-wrap:break-word;
+
+        word-break:normal;
+
+    }
+
+
+
+    /*-----------------------------------------------------
+        3. COMPREHENSIVE RESEARCH SERVICES
+    -----------------------------------------------------*/
+
+    .research-services{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+        width:100%;
+
+        margin-top:30px;
+
+    }
+
+
+    .service-item{
+
+        width:100%;
+
+        min-width:0;
+
+        min-height:70px;
+
+        padding:18px 18px;
+
+        box-sizing:border-box;
+
+        gap:14px;
+
+        overflow:hidden;
+
+    }
+
+
+    .service-item i{
+
+        width:42px;
+
+        height:42px;
+
+        min-width:42px;
+
+        flex:0 0 42px;
+
+        font-size:17px;
+
+    }
+
+
+    .service-item span{
+
+        font-size:15px;
+
+        line-height:1.5;
+
+        overflow-wrap:break-word;
+
+        word-break:normal;
+
+    }
+
+
+
+    /*-----------------------------------------------------
+        4. RESEARCH / CAREER CTA
+    -----------------------------------------------------*/
+
+    .research-cta{
+
+        width:100%;
+
+        max-width:100%;
+
+        margin-top:45px;
+
+        padding:45px 25px;
+
+        border-radius:22px;
+
+        box-sizing:border-box;
+
+        overflow:hidden;
+
+        text-align:center;
+
+    }
+
+
+    .research-cta-content{
+
+        width:100%;
+
+        max-width:100%;
+
+        margin:0 auto;
+
+        text-align:center;
+
+        box-sizing:border-box;
+
+    }
+
+
+    .research-cta-content h3{
+
+        width:100%;
+
+        max-width:100%;
+
+        margin:0 auto 18px;
+
+        font-size:30px;
+
+        line-height:1.3;
+
+        text-align:center;
+
+        overflow-wrap:break-word;
+
+        word-break:normal;
+
+    }
+
+
+    .research-cta-content p{
+
+        width:100%;
+
+        max-width:650px;
+
+        margin:0 auto 30px;
+
+        padding:0;
+
+        font-size:15px;
+
+        line-height:1.7;
+
+        text-align:center;
+
+        word-spacing:normal;
+
+        letter-spacing:normal;
+
+        overflow-wrap:break-word;
+
+    }
+
+
+    /* CTA FEATURES */
+
+    .cta-features{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+        gap:14px;
+
+        width:100%;
+
+        margin:30px 0;
+
+    }
+
+
+    .cta-feature{
+
+        width:100%;
+
+        min-width:0;
+
+        box-sizing:border-box;
+
+        padding:16px 18px;
+
+        gap:12px;
+
+        overflow:hidden;
+
+    }
+
+
+    .cta-feature i{
+
+        width:40px;
+
+        height:40px;
+
+        min-width:40px;
+
+        flex:0 0 40px;
+
+        font-size:17px;
+
+    }
+
+
+    .cta-feature span{
+
+        font-size:15px;
+
+        line-height:1.45;
+
+        overflow-wrap:break-word;
+
+    }
+
+
+    /* CTA BUTTONS */
+
+    .research-cta-buttons{
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        justify-content:center;
+
+        gap:14px;
+
+        width:100%;
+
+        margin-top:25px;
+
+    }
+
+
+    .research-cta-buttons .btn-primary,
+    .research-cta-buttons .btn-secondary{
+
+        width:100%;
+
+        max-width:300px;
+
+        min-width:0;
+
+        box-sizing:border-box;
+
+        justify-content:center;
+
+    }
+
+}
+
+
+
+/*=========================================================
+                    MOBILE
+                    576px and BELOW
+=========================================================*/
+
+@media (max-width:576px){
+
+    /*-----------------------------------------------
+        JOURNAL SECTION
+    -----------------------------------------------*/
+
+    .journal-container{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+
+        margin-top:25px;
+
+    }
+
+
+    .journal-card{
+
+        padding:24px 20px;
+
+        border-radius:18px;
+
+    }
+
+
+    .journal-card i{
+
+        width:58px;
+
+        height:58px;
+
+        font-size:24px;
+
+        margin-bottom:18px;
+
+    }
+
+
+    .journal-card h4{
+
+        font-size:20px;
+
+        line-height:1.35;
+
+        margin-bottom:13px;
+
+    }
+
+
+    .journal-card p{
+
+        font-size:14px;
+
+        line-height:1.65;
+
+        text-align:left;
+
+    }
+
+
+
+    /*-----------------------------------------------
+        RESEARCH EXPERTISE
+    -----------------------------------------------*/
+
+    .domain-container{
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+        gap:12px;
+
+        margin-top:25px;
+
+    }
+
+
+    .domain-card{
+
+        min-height:125px;
+
+        padding:18px 8px;
+
+        border-radius:16px;
+
+        font-size:14px;
+
+        line-height:1.35;
+
+    }
+
+
+    .domain-card i{
+
+        width:52px;
+
+        height:52px;
+
+        font-size:21px;
+
+        margin-bottom:11px;
+
+    }
+
+
+    .domain-card span{
+
+        font-size:14px;
+
+        line-height:1.35;
+
+    }
+
+
+
+    /*-----------------------------------------------
+        RESEARCH SERVICES
+    -----------------------------------------------*/
+
+    .research-services{
+
+        grid-template-columns:1fr;
+
+        gap:12px;
+
+        margin-top:25px;
+
+    }
+
+
+    .service-item{
+
+        min-height:64px;
+
+        padding:15px 14px;
+
+        gap:11px;
+
+        border-radius:15px;
+
+    }
+
+
+    .service-item i{
+
+        width:38px;
+
+        height:38px;
+
+        min-width:38px;
+
+        flex-basis:38px;
+
+        font-size:15px;
+
+    }
+
+
+    .service-item span{
+
+        font-size:14px;
+
+        line-height:1.4;
+
+    }
+
+
+
+    /*-----------------------------------------------
+        CTA
+    -----------------------------------------------*/
+
+    .research-cta{
+
+        padding:35px 18px;
+
+        margin-top:35px;
+
+        border-radius:18px;
+
+    }
+
+
+    .research-cta-content h3{
+
+        font-size:25px;
+
+        line-height:1.3;
+
+        margin-bottom:16px;
+
+    }
+
+
+    .research-cta-content p{
+
+        font-size:14px;
+
+        line-height:1.65;
+
+        margin-bottom:25px;
+
+    }
+
+
+    .cta-features{
+
+        grid-template-columns:1fr;
+
+        gap:11px;
+
+        margin:25px 0;
+
+    }
+
+
+    .cta-feature{
+
+        padding:14px;
+
+        border-radius:14px;
+
+    }
+
+
+    .cta-feature i{
+
+        width:38px;
+
+        height:38px;
+
+        min-width:38px;
+
+        flex-basis:38px;
+
+    }
+
+
+    .cta-feature span{
+
+        font-size:14px;
+
+        line-height:1.4;
+
+    }
+
+
+    .research-cta-buttons{
+
+        margin-top:20px;
+
+    }
+
+
+    .research-cta-buttons .btn-primary,
+    .research-cta-buttons .btn-secondary{
+
+        width:100%;
+
+        max-width:280px;
+
+        min-width:0;
+
+        font-size:14px;
+
+        padding:14px 18px;
+
+    }
+
+}
+
+
+
+/*=========================================================
+                    SMALL MOBILE
+                    480px and BELOW
+=========================================================*/
+
+@media (max-width:480px){
+
+    /* JOURNAL */
+
+    .journal-card{
+
+        padding:22px 18px;
+
+    }
+
+
+    .journal-card h4{
+
+        font-size:19px;
+
+    }
+
+
+    .journal-card p{
+
+        font-size:13.5px;
+
+        line-height:1.6;
+
+    }
+
+
+
+    /* RESEARCH EXPERTISE */
+
+    .domain-container{
+
+        gap:10px;
+
+    }
+
+
+    .domain-card{
+
+        min-height:115px;
+
+        padding:16px 6px;
+
+        font-size:13px;
+
+    }
+
+
+    .domain-card i{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:19px;
+
+        margin-bottom:9px;
+
+    }
+
+
+    .domain-card span{
+
+        font-size:13px;
+
+    }
+
+
+
+    /* RESEARCH SERVICES */
+
+    .service-item{
+
+        padding:14px 12px;
+
+    }
+
+
+    .service-item i{
+
+        width:36px;
+
+        height:36px;
+
+        min-width:36px;
+
+        flex-basis:36px;
+
+        font-size:14px;
+
+    }
+
+
+    .service-item span{
+
+        font-size:13.5px;
+
+    }
+
+
+
+    /* CTA */
+
+    .research-cta{
+
+        padding:30px 15px;
+
+    }
+
+
+    .research-cta-content h3{
+
+        font-size:22px;
+
+    }
+
+
+    .research-cta-content p{
+
+        font-size:13.5px;
+
+        line-height:1.6;
+
+    }
+
+
+    .cta-feature{
+
+        padding:13px;
+
+    }
+
+
+    .cta-feature span{
+
+        font-size:13.5px;
+
+    }
+
+}
+
+
+
+/*=========================================================
+                    VERY SMALL MOBILE
+                    360px and BELOW
+=========================================================*/
+
+@media (max-width:360px){
+
+    .journal-card{
+
+        padding:20px 16px;
+
+    }
+
+
+    .journal-card h4{
+
+        font-size:18px;
+
+    }
+
+
+    .journal-card p{
+
+        font-size:13px;
+
+    }
+
+
+    .domain-container{
+
+        grid-template-columns:1fr;
+
+        gap:12px;
+
+    }
+
+
+    .domain-card{
+
+        min-height:110px;
+
+        font-size:14px;
+
+    }
+
+
+    .domain-card span{
+
+        font-size:14px;
+
+    }
+
+
+    .research-services{
+
+        gap:10px;
+
+    }
+
+
+    .service-item{
+
+        padding:13px 11px;
+
+    }
+
+
+    .service-item span{
+
+        font-size:13px;
+
+    }
+
+
+    .research-cta{
+
+        padding:28px 13px;
+
+    }
+
+
+    .research-cta-content h3{
+
+        font-size:20px;
+
+    }
+
+
+    .research-cta-content p{
+
+        font-size:13px;
+
+    }
+
+
+    .cta-feature span{
+
+        font-size:13px;
+
+    }
+
+
+    .research-cta-buttons .btn-primary,
+    .research-cta-buttons .btn-secondary{
+
+        max-width:100%;
+
+        font-size:13px;
+
+    }
+
+}
+
+
+/*======================================================================
+                END OF RESPONSIVE.CSS
+======================================================================*/
